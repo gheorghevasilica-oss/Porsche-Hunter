@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-30T13:56:51.493Z",
+  "generatedAt": "2026-11-30T14:40:45.163Z",
   "selectedCountry": "ALL",
   "found": 1460,
-  "eligible": 113,
+  "eligible": 33,
   "rejected": {
     "LISTING_STATUS": 569,
-    "MILEAGE_FILTER": 82,
-    "PRICE_FILTER": 524,
+    "MY2022_PRICE_CAP": 53,
+    "PRICE_FILTER": 658,
+    "MILEAGE_FILTER": 23,
     "YEAR_FILTER": 59,
-    "MY2022_PRICE_CAP": 48,
     "COUNTRY_EXCLUDED": 65
   }
 }
