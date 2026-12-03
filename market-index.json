@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T19:58:02.172Z",
+  "generatedAt": "2026-12-03T06:51:16.071Z",
   "preferences": {
     "profileName": "CUSTOM",
     "filters": {
@@ -1084,7 +1084,7 @@
       "equipmentConfidence": 63,
       "firstSeen": "2026-10-22T22:07:36.957Z",
       "lastSeen": "2026-10-22T22:07:36.957Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -3893,7 +3893,7 @@
       "equipmentConfidence": 64,
       "firstSeen": "2026-10-22T22:04:14.929Z",
       "lastSeen": "2026-11-04T20:33:02.974Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -4083,7 +4083,7 @@
       "equipmentConfidence": 62,
       "firstSeen": "2026-10-22T22:09:07.964Z",
       "lastSeen": "2026-12-02T18:09:46.685Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -4774,7 +4774,7 @@
       "equipmentConfidence": 58,
       "firstSeen": "2026-10-22T22:04:10.927Z",
       "lastSeen": "2026-10-29T18:53:26.298Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -5393,7 +5393,7 @@
       "equipmentConfidence": 46,
       "firstSeen": "2026-10-01T20:17:24.190Z",
       "lastSeen": "2026-11-09T16:20:48.113Z",
-      "daysOnMarket": 61,
+      "daysOnMarket": 62,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -6233,7 +6233,7 @@
       "equipmentConfidence": 49,
       "firstSeen": "2026-10-01T20:17:50.181Z",
       "lastSeen": "2026-10-15T22:02:40.180Z",
-      "daysOnMarket": 61,
+      "daysOnMarket": 62,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -9157,7 +9157,7 @@
       "equipmentConfidence": 66,
       "firstSeen": "2026-10-22T22:09:54.925Z",
       "lastSeen": "2026-12-02T18:09:52.615Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -10384,7 +10384,7 @@
       "equipmentConfidence": 38,
       "firstSeen": "2026-10-22T22:03:21.391Z",
       "lastSeen": "2026-10-29T18:52:29.396Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -10479,7 +10479,7 @@
       "equipmentConfidence": 53,
       "firstSeen": "2026-10-01T20:17:52.050Z",
       "lastSeen": "2026-11-23T19:16:38.829Z",
-      "daysOnMarket": 61,
+      "daysOnMarket": 62,
       "listingStatus": "NOT_SEEN",
       "priceHistory": [
         {
@@ -10653,7 +10653,7 @@
       "equipmentConfidence": 59,
       "firstSeen": "2026-09-22T06:48:10.917Z",
       "lastSeen": "2026-11-09T16:23:27.842Z",
-      "daysOnMarket": 71,
+      "daysOnMarket": 72,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -12288,7 +12288,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-11-04T20:31:45.942Z",
       "lastSeen": "2026-11-04T20:31:45.942Z",
-      "daysOnMarket": 27,
+      "daysOnMarket": 28,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -12909,7 +12909,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:03:19.754Z",
       "lastSeen": "2026-10-22T22:03:19.754Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -14249,7 +14249,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-01T20:17:24.191Z",
       "lastSeen": "2026-10-01T20:17:24.191Z",
-      "daysOnMarket": 61,
+      "daysOnMarket": 62,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -14947,7 +14947,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-01T20:17:30.397Z",
       "lastSeen": "2026-10-05T20:45:22.580Z",
-      "daysOnMarket": 61,
+      "daysOnMarket": 62,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -15158,7 +15158,7 @@
       "equipmentConfidence": 43,
       "firstSeen": "2026-10-22T22:07:49.958Z",
       "lastSeen": "2026-11-09T16:23:30.844Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -17310,7 +17310,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-09-11T21:14:36.643Z",
       "lastSeen": "2026-10-05T20:45:38.670Z",
-      "daysOnMarket": 81,
+      "daysOnMarket": 82,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -17433,7 +17433,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-11-04T20:34:13.947Z",
       "lastSeen": "2026-11-04T20:34:13.947Z",
-      "daysOnMarket": 27,
+      "daysOnMarket": 28,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -18013,7 +18013,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:05:48.032Z",
       "lastSeen": "2026-12-02T18:09:46.710Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -19293,7 +19293,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:05:57.839Z",
       "lastSeen": "2026-10-22T22:05:57.839Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -19937,7 +19937,7 @@
       "equipmentConfidence": 45,
       "firstSeen": "2026-10-13T06:09:40.935Z",
       "lastSeen": "2026-11-09T16:22:50.840Z",
-      "daysOnMarket": 50,
+      "daysOnMarket": 51,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -20083,7 +20083,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-01T20:17:52.050Z",
       "lastSeen": "2026-10-15T22:02:57.854Z",
-      "daysOnMarket": 61,
+      "daysOnMarket": 62,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -20563,7 +20563,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:05:48.032Z",
       "lastSeen": "2026-12-02T18:09:40.587Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -27089,7 +27089,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:05:56.175Z",
       "lastSeen": "2026-12-02T18:09:52.617Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -27212,7 +27212,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:05:51.911Z",
       "lastSeen": "2026-10-29T18:55:34.362Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -27481,7 +27481,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:06:08.646Z",
       "lastSeen": "2026-11-09T16:24:00.887Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -27850,7 +27850,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-01T20:17:24.191Z",
       "lastSeen": "2026-10-15T22:01:56.866Z",
-      "daysOnMarket": 61,
+      "daysOnMarket": 62,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -28571,7 +28571,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:05:51.909Z",
       "lastSeen": "2026-10-22T22:05:51.909Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -28856,7 +28856,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:05:40.085Z",
       "lastSeen": "2026-10-29T18:55:19.440Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -33749,7 +33749,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-15T05:22:14.288Z",
       "lastSeen": "2026-11-09T16:24:24.883Z",
-      "daysOnMarket": 48,
+      "daysOnMarket": 49,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -35715,7 +35715,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:06:43.986Z",
       "lastSeen": "2026-11-09T16:24:46.861Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -40317,7 +40317,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-15T05:22:43.845Z",
       "lastSeen": "2026-11-04T16:24:33.823Z",
-      "daysOnMarket": 48,
+      "daysOnMarket": 49,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -43376,7 +43376,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:03:34.629Z",
       "lastSeen": "2026-11-23T19:12:16.395Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -45207,7 +45207,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:06:49.320Z",
       "lastSeen": "2026-10-22T22:06:49.320Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -46704,7 +46704,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:07:06.183Z",
       "lastSeen": "2026-12-02T18:11:28.131Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -47052,7 +47052,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-15T05:22:14.288Z",
       "lastSeen": "2026-11-23T19:17:29.724Z",
-      "daysOnMarket": 48,
+      "daysOnMarket": 49,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -50173,7 +50173,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:06:46.344Z",
       "lastSeen": "2026-12-02T18:10:56.585Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -51360,7 +51360,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:07:03.264Z",
       "lastSeen": "2026-12-02T18:11:22.611Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -52931,7 +52931,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:03:34.628Z",
       "lastSeen": "2026-10-22T22:03:34.628Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -54131,7 +54131,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:05:08.909Z",
       "lastSeen": "2026-10-22T22:05:08.909Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -54810,7 +54810,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:06:59.178Z",
       "lastSeen": "2026-10-22T22:06:59.178Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -55865,7 +55865,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:06:42.165Z",
       "lastSeen": "2026-10-22T22:06:42.165Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -56150,7 +56150,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:06:46.345Z",
       "lastSeen": "2026-10-22T22:06:46.345Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -61642,7 +61642,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:06:46.345Z",
       "lastSeen": "2026-11-09T16:24:49.873Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -63443,7 +63443,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:06:16.260Z",
       "lastSeen": "2026-10-22T22:06:16.260Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -65512,7 +65512,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-09-22T06:48:34.924Z",
       "lastSeen": "2026-09-22T06:48:34.924Z",
-      "daysOnMarket": 71,
+      "daysOnMarket": 72,
       "listingStatus": "NOT_SEEN",
       "priceHistory": [
         {
@@ -68615,7 +68615,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-01T20:19:06.929Z",
       "lastSeen": "2026-10-01T20:19:06.929Z",
-      "daysOnMarket": 61,
+      "daysOnMarket": 62,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -70206,7 +70206,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:06:23.029Z",
       "lastSeen": "2026-12-02T18:10:21.615Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -71004,7 +71004,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:10:06.263Z",
       "lastSeen": "2026-10-22T22:10:06.263Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -72429,7 +72429,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:03:26.295Z",
       "lastSeen": "2026-10-22T22:03:26.295Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -75178,7 +75178,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:03:31.238Z",
       "lastSeen": "2026-11-30T13:01:18.732Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -75463,7 +75463,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:05:08.907Z",
       "lastSeen": "2026-11-23T19:15:48.489Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -82901,7 +82901,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:06:11.298Z",
       "lastSeen": "2026-12-02T18:10:15.565Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "ACTIVE",
       "priceHistory": [
         {
@@ -83166,7 +83166,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:10:04.010Z",
       "lastSeen": "2026-10-22T22:10:04.010Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -83305,7 +83305,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-09-22T06:48:34.925Z",
       "lastSeen": "2026-09-22T06:48:34.925Z",
-      "daysOnMarket": 71,
+      "daysOnMarket": 72,
       "listingStatus": "NOT_SEEN",
       "priceHistory": [
         {
@@ -85070,7 +85070,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:06:00.151Z",
       "lastSeen": "2026-10-22T22:06:00.151Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "REMOVED",
       "priceHistory": [
         {
@@ -85538,7 +85538,7 @@
       "equipmentConfidence": 0,
       "firstSeen": "2026-10-22T22:05:53.911Z",
       "lastSeen": "2026-11-23T19:16:59.862Z",
-      "daysOnMarket": 40,
+      "daysOnMarket": 41,
       "listingStatus": "NOT_SEEN",
       "priceHistory": [
         {
